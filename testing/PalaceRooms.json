@@ -860,7 +860,6 @@
     "vanillaPalaceNumber": 5,
     "vanillaMap": 50,
     "group": "vanilla",
-    "targetPalaceNumber": null,
     "connections": "0001"
   },
   {
@@ -1664,7 +1663,6 @@
     "vanillaMap": 45,
     "group": "vanilla",
     "tags": ["WalkthroughWall"],
-    "targetPalaceNumber": 7,
     "connections": "0101",
     "hasDrop": true,
     "requirements": ["GLOVE"]
@@ -1842,7 +1840,6 @@
     "vanillaMap": 41,
     "group": "vanilla",
     "tags": ["WalkthroughWall"],
-    "targetPalaceNumber": 7,
     "connections": "0001",
     "suppressWarnings": ["DropTilesInNonDropRoom"]
   },
@@ -2138,11 +2135,29 @@
     "connections": "1000"
   },
   {
+    "name": "Stub exit left GP",
+    "author": "Ellendar",
+    "group": "STUBS",
+    "targetPalaceNumber": 7,
+    "sideview": "0A600008870AA040D10F",
+    "enemies": "01",
+    "connections": "1000"
+  },
+  {
     "name": "Stub exit right",
     "author": "Ellendar",
     "group": "STUBS",
     "targetPalaceNumber": null,
     "sideview": "0C600F08E300D8008009A040",
+    "enemies": "01",
+    "connections": "0001"
+  },
+  {
+    "name": "Stub exit right GP",
+    "author": "Ellendar",
+    "group": "STUBS",
+    "targetPalaceNumber": 7,
+    "sideview": "0C600F08E300D800800AA040",
     "enemies": "01",
     "connections": "0001"
   },
@@ -4642,9 +4657,6 @@
     "linkedRoomName": "Split top/bottom item room A",
     "enabled": false,
     "group": "V4_0",
-    "targetPalaceNumber": null,
-    "sideview": "31600610F75080F1D200502F60206B20617482C2522F61206B2061748205512C6220A344920F026322717391744802D10E",
-    "enemies": "071A5950466E5E",
     "connections": "1001",
     "suppressWarnings": ["DropTilesInNonDropRoom"]
   },
@@ -5566,9 +5578,6 @@
     "enabled": false,
     "group": "V4_0",
     "tags": ["WalkthroughWall"],
-    "targetPalaceNumber": 7,
-    "sideview": "4B600E08D408980F12D20FD40860C7B006B106B1064100B006B106B106B1064100B00661B3B006B106B1064100B006619380239095430061C94300440063B34100639B410044004400D30E",
-    "enemies": "0717D9334432C4",
     "connections": "1000",
     "suppressWarnings": ["DropTilesInNonDropRoom"]
   },
@@ -5622,9 +5631,6 @@
     "enabled": false,
     "group": "V4_0",
     "tags": ["WalkthroughWall"],
-    "targetPalaceNumber": 7,
-    "sideview": "18600E08E100D080609CA03FBAB1639FD3086D9EDF051023",
-    "enemies": "050B560496",
     "connections": "1100",
     "hasDrop": true,
     "requirements": ["GLOVE"]
@@ -5759,9 +5765,6 @@
     "linkedRoomName": "Elevator peek item room Left",
     "enabled": false,
     "group": "V5_0",
-    "targetPalaceNumber": null,
-    "sideview": "37600E08D00848096020217F407F602FD2082E8BA54671C2940F00D20FF25000F1B071D208430022C8420022C8420022C8420022C84200",
-    "enemies": "0774D879447C18",
     "connections": "0011"
   },
   {
@@ -5877,9 +5880,6 @@
     "linkedRoomName": "P5 Item Peek Room Right",
     "enabled": false,
     "group": "V5_0",
-    "targetPalaceNumber": null,
-    "sideview": "19600808E1006D0980C2D50FD508A045910F0083C1D57E8105",
-    "enemies": "091E067A0C785A4D45",
     "connections": "1000"
   },
   {
@@ -8661,9 +8661,6 @@
     "linkedRoomName": "Top-Bottom Segmented Item Room A1",
     "enabled": false,
     "tags": ["SGL"],
-    "targetPalaceNumber": null,
-    "sideview": "3B600F08D00ED20843004409602FD10DD200502E4145310F0023C1687C1224157C3305A2216172F15080F1D205D204D302D300440057097020D10E",
-    "enemies": "0772D970593CC5",
     "connections": "1100"
   },
   {
@@ -8683,9 +8680,6 @@
     "linkedRoomName": "Left-Right Segmented Item Room A1",
     "enabled": false,
     "tags": ["SGL"],
-    "targetPalaceNumber": null,
-    "sideview": "31600F08F75000F1D500A2454100900F0083C14500D40E8605D708207340234700D302D304D3045077D200A0418109D104",
-    "enemies": "057B997559",
     "connections": "0110"
   },
   {
@@ -9299,12 +9293,8 @@
     "overrides": "L7 Bottom Side",
     "enabled": false,
     "tags": ["SGL"],
-    "targetPalaceNumber": 7,
-    "sideview": "166005081023D408609E6F9F8B3190C1D280639CDD0E",
-    "enemies": "090B567E4508800496",
     "connections": "0001",
     "hasDrop": false,
-    "itemPresenceBits": "1111",
     "requirements": []
   },
   {
@@ -9327,9 +9317,6 @@
     "overrides": "Reverse L7 Bottom Side",
     "enabled": false,
     "tags": ["SGL"],
-    "targetPalaceNumber": 7,
-    "sideview": "18600E08E100D080609C6D9FD308803190C16D9EDF051023",
-    "enemies": "090B56718508400496",
     "connections": "1000",
     "hasDrop": false,
     "requirements": []
@@ -9553,9 +9540,6 @@
     "author": "aaron2u2",
     "linkedRoomName": "aaron2u2 Segmented Drop/Lava LEFT",
     "enabled": false,
-    "targetPalaceNumber": null,
-    "sideview": "18600E10DA80505D6001B8F5D60FDF80F014505D6D02D10E",
-    "enemies": "0D4A1644D75E0E5C8E0C860E06",
     "connections": "0001"
   },
   {
